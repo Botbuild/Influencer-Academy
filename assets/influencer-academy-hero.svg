@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 680" role="img" aria-labelledby="title desc">
+  <title id="title">Creator academy workspace</title>
+  <desc id="desc">A modern creator desk with camera, video cards, analytics, content calendar, and strategy notes.</desc>
+  <defs>
+    <linearGradient id="screen" x1="110" y1="70" x2="780" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf5ff"/>
+    </linearGradient>
+    <linearGradient id="redYellow" x1="134" y1="86" x2="320" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f05252"/>
+      <stop offset="1" stop-color="#f7c948"/>
+    </linearGradient>
+    <linearGradient id="aquaViolet" x1="486" y1="84" x2="760" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1fb9b4"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#243b63" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="920" height="680" rx="46" fill="#f6f8fc"/>
+  <path d="M70 168c76-96 207-122 321-72 85 37 126 23 199-6 94-37 203 4 248 94 55 110-6 241-112 289-93 43-165 10-245 64-117 78-292 38-369-64C44 382 11 243 70 168Z" fill="#e9f7f6"/>
+  <g filter="url(#shadow)">
+    <rect x="126" y="82" width="668" height="426" rx="28" fill="url(#screen)" stroke="#d5dfed" stroke-width="4"/>
+    <rect x="160" y="124" width="306" height="204" rx="20" fill="url(#redYellow)"/>
+    <circle cx="232" cy="202" r="58" fill="#fff" opacity=".24"/>
+    <path d="M294 178v96l86-48-86-48Z" fill="#fff"/>
+    <rect x="492" y="124" width="250" height="68" rx="16" fill="#172642"/>
+    <rect x="520" y="150" width="104" height="14" rx="7" fill="#ffffff"/>
+    <rect x="640" y="150" width="72" height="14" rx="7" fill="#f7c948"/>
+    <rect x="492" y="216" width="112" height="112" rx="18" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <rect x="626" y="216" width="116" height="112" rx="18" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <path d="M522 288l22-38 18 24 17-16 22 30H522Z" fill="#1fb9b4"/>
+    <rect x="652" y="246" width="64" height="10" rx="5" fill="#f05252"/>
+    <rect x="652" y="270" width="46" height="10" rx="5" fill="#243b63"/>
+    <rect x="160" y="354" width="160" height="98" rx="18" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <rect x="344" y="354" width="160" height="98" rx="18" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <rect x="528" y="354" width="214" height="98" rx="18" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <rect x="188" y="384" width="92" height="12" rx="6" fill="#243b63"/>
+    <rect x="188" y="410" width="60" height="12" rx="6" fill="#1fb9b4"/>
+    <rect x="372" y="384" width="100" height="12" rx="6" fill="#243b63"/>
+    <rect x="372" y="410" width="76" height="12" rx="6" fill="#f7c948"/>
+    <path d="M564 420V382M610 420v-58M656 420v-78M702 420v-45" stroke="#7c5cff" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="94" y="494" width="252" height="92" rx="22" fill="#ffffff" stroke="#dce4ef" stroke-width="3"/>
+    <circle cx="145" cy="540" r="28" fill="#243b63"/>
+    <circle cx="145" cy="540" r="12" fill="#1fb9b4"/>
+    <rect x="188" y="522" width="110" height="12" rx="6" fill="#172642"/>
+    <rect x="188" y="548" width="78" height="12" rx="6" fill="#f05252"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="588" y="482" width="216" height="116" rx="24" fill="#172642"/>
+    <rect x="620" y="518" width="152" height="14" rx="7" fill="#ffffff"/>
+    <rect x="620" y="548" width="104" height="14" rx="7" fill="#f7c948"/>
+    <circle cx="760" cy="552" r="20" fill="#f05252"/>
+  </g>
+  <g>
+    <circle cx="84" cy="104" r="12" fill="#f05252"/>
+    <circle cx="838" cy="116" r="16" fill="#f7c948"/>
+    <circle cx="826" cy="438" r="10" fill="#1fb9b4"/>
+    <path d="M74 416h62M105 385v62M778 42h58M807 13v58" stroke="#7c5cff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Influencer Academy | Creator Strategy Course</title>
+  <meta name="description" content="Influencer Academy teaches young creators strategy, consistency, creativity, and audience understanding through interactive lessons and creator challenges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;750;850;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Influencer Academy home">
+      <span class="brand-mark">IA</span>
+      <span>
+        <strong>Influencer Academy</strong>
+        <small>Creator strategy course</small>
+      </span>
+    </a>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#curriculum">Lessons</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#activities">Activities</a>
+      <a href="#resources">Resources</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open course menu" aria-expanded="false">Menu</button>
+  </header>
+
+  <main id="home">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Online course for young creators</p>
+        <h1>Build a Brand, Not Just a Following</h1>
+        <p class="hero-text">Learn how successful digital brands are built through strategy, creativity, audience understanding, and consistent practice.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#course" id="startLearning">Start Learning</a>
+          <a class="secondary-action" href="#curriculum">View Lessons</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Creator dashboard illustration">
+        <img src="assets/influencer-academy-hero.svg" alt="Illustrated creator workspace with camera, content calendar, analytics, and video planning cards">
+      </div>
+    </section>
+
+    <section class="overview-band" aria-label="Course overview">
+      <article>
+        <span>6</span>
+        <strong>Complete lessons</strong>
+        <p>Audience, brand, strategy, storytelling, presentation, and consistency.</p>
+      </article>
+      <article>
+        <span id="overviewProgress">0%</span>
+        <strong>Your progress</strong>
+        <p>Progress, streaks, badges, and certificate status are saved on this device.</p>
+      </article>
+      <article>
+        <span>4</span>
+        <strong>Practice tools</strong>
+        <p>Build personas, plan content, define your brand, and sharpen thumbnails.</p>
+      </article>
+    </section>
+
+    <section class="struggle-section" id="struggles">
+      <div class="section-heading">
+        <p class="eyebrow">Why most creators struggle</p>
+        <h2>Talent helps, but systems keep creators growing.</h2>
+      </div>
+      <div class="mistake-grid">
+        <article>
+          <span>01</span>
+          <h3>Inconsistent posting</h3>
+          <p>Posting only when inspiration appears makes it hard for audiences to build a habit around your work.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Poor thumbnails</h3>
+          <p>If the first visual is unclear, viewers may never discover the strong idea inside the video.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>No target audience</h3>
+          <p>Trying to reach everyone usually creates content that feels vague to the people who would care most.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Weak storytelling</h3>
+          <p>Information needs shape. Strong hooks, stakes, pacing, and payoffs make ideas memorable.</p>
+        </article>
+        <article>
+          <span>05</span>
+          <h3>Trend chasing</h3>
+          <p>Trends can help, but copying without strategy makes a creator forget their own point of view.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard-section" id="dashboard">
+      <div class="section-heading compact">
+        <p class="eyebrow">Student dashboard</p>
+        <h2>Your creator growth map</h2>
+      </div>
+      <div class="dashboard-grid">
+        <article class="metric-card">
+          <small>Lessons completed</small>
+          <strong id="completedCount">0 / 6</strong>
+          <div class="meter"><span id="dashboardMeter"></span></div>
+        </article>
+        <article class="metric-card">
+          <small>Current progress</small>
+          <strong id="progressPercent">0%</strong>
+          <p id="progressMessage">Start with audience clarity.</p>
+        </article>
+        <article class="metric-card">
+          <small>Streak</small>
+          <strong><span id="streakCount">0</span> days</strong>
+          <p id="streakMessage">Complete a lesson to start a study streak.</p>
+        </article>
+        <article class="metric-card next-card">
+          <small>Recommended next lesson</small>
+          <strong id="nextLessonLabel">Lesson 1</strong>
+          <button type="button" class="text-button" id="nextLessonButton">Open Lesson</button>
+        </article>
+      </div>
+      <div class="badge-row" id="badgeRow" aria-label="Earned badges"></div>
+    </section>
+
+    <section class="curriculum-section" id="curriculum">
+      <div class="section-heading">
+        <p class="eyebrow">Course curriculum preview</p>
+        <h2>Learn the real skills behind a digital brand.</h2>
+      </div>
+      <div class="curriculum-grid" id="curriculumGrid"></div>
+    </section>
+
+    <section class="course-shell" id="course" aria-label="Course lessons">
+      <aside class="course-sidebar">
+        <div class="sidebar-head">
+          <p class="eyebrow">Course navigation</p>
+          <h2>Lessons</h2>
+        </div>
+        <div class="lesson-nav" id="lessonNav"></div>
+      </aside>
+      <section class="lesson-page" id="lessonPage" tabindex="-1"></section>
+    </section>
+
+    <section class="activities-section" id="activities">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive activities</p>
+        <h2>Turn the lessons into creator decisions.</h2>
+      </div>
+      <div class="activity-tabs" role="tablist" aria-label="Creator worksheets">
+        <button type="button" class="active" data-activity="persona" role="tab">Persona Builder</button>
+        <button type="button" data-activity="brand" role="tab">Brand Identity</button>
+        <button type="button" data-activity="planner" role="tab">Content Planner</button>
+        <button type="button" data-activity="thumbnail" role="tab">Thumbnail Challenge</button>
+        <button type="button" data-activity="story" role="tab">Storytelling</button>
+      </div>
+      <div class="activity-panel" id="activityPanel"></div>
+    </section>
+
+    <section class="challenge-section" id="resources">
+      <div class="creator-challenge">
+        <div>
+          <p class="eyebrow">Creator challenge</p>
+          <h2>7-Day Brand Builder Sprint</h2>
+          <p>Finish one focused creator task each day: define your audience, draft content pillars, sketch thumbnails, write hooks, and review what improved.</p>
+        </div>
+        <button type="button" class="primary-action button-action" id="joinChallenge">Join Challenge</button>
+      </div>
+      <div class="resource-grid" id="resourceGrid"></div>
+    </section>
+
+    <section class="certificate-section" id="certificate">
+      <div class="certificate-card">
+        <p class="eyebrow">Course certificate</p>
+        <h2 id="certificateTitle">Certificate locked</h2>
+        <p id="certificateCopy">Complete all lessons and quizzes to unlock your Influencer Academy certificate.</p>
+        <button type="button" class="secondary-action button-action" id="certificateButton">Check Certificate</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
